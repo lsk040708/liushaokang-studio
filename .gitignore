@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv
+# 保护个人隐私：个人录制的声音底子与声纹文件不上传至公开仓库
+voices/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.npy
